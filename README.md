@@ -86,6 +86,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0504-base-7](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0504-base-7) |
 | [0541-reverse-string-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0541-reverse-string-ii) |
 | [0696-count-binary-substrings](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0696-count-binary-substrings) |
+| [1154-day-of-the-year](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1154-day-of-the-year) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -262,6 +263,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0877-stone-game](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0989-add-to-array-form-of-integer) |
 | [1137-n-th-tribonacci-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1137-n-th-tribonacci-number) |
+| [1154-day-of-the-year](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1154-day-of-the-year) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1486-xor-operation-in-an-array) |
