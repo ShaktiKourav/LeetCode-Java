@@ -134,6 +134,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0628-maximum-product-of-three-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0643-maximum-average-subarray-i) |
 | [0746-min-cost-climbing-stairs](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0746-min-cost-climbing-stairs) |
+| [0812-largest-triangle-area](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0812-largest-triangle-area) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0877-stone-game) |
@@ -258,6 +259,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0509-fibonacci-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0728-self-dividing-numbers) |
+| [0812-largest-triangle-area](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0836-rectangle-overlap) |
 | [0866-prime-palindrome](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0866-prime-palindrome) |
 | [0877-stone-game](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0877-stone-game) |
@@ -515,6 +517,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Geometry
 |  |
 | ------- |
+| [0812-largest-triangle-area](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0836-rectangle-overlap) |
 ## String Matching
 |  |
@@ -624,4 +627,8 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0287-find-the-duplicate-number) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
