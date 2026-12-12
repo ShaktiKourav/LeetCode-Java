@@ -130,6 +130,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0287-find-the-duplicate-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0506-relative-ranks](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0561-array-partition](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
@@ -219,6 +220,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0506-relative-ranks](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0506-relative-ranks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -323,6 +325,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0268-missing-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0389-find-the-difference) |
+| [0506-relative-ranks](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1288-remove-covered-intervals) |
