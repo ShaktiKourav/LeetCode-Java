@@ -131,6 +131,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0322-coin-change](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0540-single-element-in-a-sorted-array) |
+| [0561-array-partition](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0643-maximum-average-subarray-i) |
 | [0746-min-cost-climbing-stairs](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0746-min-cost-climbing-stairs) |
@@ -322,6 +323,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0268-missing-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0389-find-the-difference) |
+| [0561-array-partition](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1331-rank-transform-of-an-array) |
@@ -414,6 +416,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0011-container-with-most-water) |
+| [0561-array-partition](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0561-array-partition) |
 | [1382-balance-a-binary-search-tree](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1382-balance-a-binary-search-tree) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -631,4 +634,8 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0812-largest-triangle-area) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
