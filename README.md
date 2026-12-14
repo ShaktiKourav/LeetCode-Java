@@ -51,6 +51,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0001-two-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0169-majority-element) |
@@ -76,6 +77,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0014-longest-common-prefix](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0171-excel-sheet-column-number) |
@@ -115,6 +117,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0075-sort-colors) |
@@ -324,6 +327,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0217-contains-duplicate) |
