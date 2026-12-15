@@ -59,6 +59,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0219-contains-duplicate-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0389-find-the-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1207-unique-number-of-occurrences) |
@@ -135,6 +136,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0268-missing-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0322-coin-change) |
+| [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0506-relative-ranks](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0540-single-element-in-a-sorted-array) |
@@ -226,6 +228,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0506-relative-ranks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1046-last-stone-weight) |
@@ -333,6 +336,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0217-contains-duplicate](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0389-find-the-difference) |
 | [0506-relative-ranks](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0506-relative-ranks) |
@@ -351,6 +355,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 | [1382-balance-a-binary-search-tree](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1382-balance-a-binary-search-tree) |
 ## Depth-First Search
 |  |
@@ -460,6 +465,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 ## Simulation
 |  |
 | ------- |
@@ -652,4 +658,12 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0561-array-partition) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
