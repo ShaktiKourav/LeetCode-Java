@@ -122,6 +122,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0041-first-missing-positive](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0075-sort-colors) |
@@ -248,6 +249,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0064-minimum-path-sum) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -481,6 +483,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0054-spiral-matrix) |
 | [0415-add-strings](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0415-add-strings) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [2562-find-the-array-concatenation-value](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/2562-find-the-array-concatenation-value) |
