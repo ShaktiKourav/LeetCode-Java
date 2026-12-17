@@ -120,6 +120,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0064-minimum-path-sum) |
@@ -246,6 +247,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0064-minimum-path-sum) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -257,6 +259,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | ------- |
 | [0002-add-two-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0070-climbing-stairs) |
