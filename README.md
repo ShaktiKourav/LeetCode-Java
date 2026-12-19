@@ -123,6 +123,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0041-first-missing-positive](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0064-minimum-path-sum) |
@@ -371,6 +372,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 | [1382-balance-a-binary-search-tree](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1382-balance-a-binary-search-tree) |
@@ -430,6 +432,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0064-minimum-path-sum) |
