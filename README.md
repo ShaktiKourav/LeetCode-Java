@@ -79,6 +79,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -423,6 +424,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0016-3sum-closest) |
@@ -461,6 +463,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0062-unique-paths) |
@@ -732,4 +735,8 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0881-boats-to-save-people) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
