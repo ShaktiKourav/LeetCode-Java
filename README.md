@@ -66,6 +66,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0389-find-the-difference](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0567-permutation-in-string) |
 | [1207-unique-number-of-occurrences](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1207-unique-number-of-occurrences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1331-rank-transform-of-an-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1331-rank-transform-of-an-array) |
@@ -98,6 +99,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0424-longest-repeating-character-replacement](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0504-base-7](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0504-base-7) |
 | [0541-reverse-string-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0541-reverse-string-ii) |
+| [0567-permutation-in-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0567-permutation-in-string) |
 | [0696-count-binary-substrings](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0696-count-binary-substrings) |
 | [1154-day-of-the-year](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1154-day-of-the-year) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -114,6 +116,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0209-minimum-size-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0643-maximum-average-subarray-i) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Array
@@ -456,6 +459,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0541-reverse-string-ii) |
+| [0567-permutation-in-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0567-permutation-in-string) |
 | [0696-count-binary-substrings](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0696-count-binary-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0881-boats-to-save-people) |
