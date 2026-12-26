@@ -52,6 +52,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0160-intersection-of-two-linked-lists) |
@@ -86,6 +87,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0020-valid-parentheses](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0168-excel-sheet-column-title) |
@@ -113,6 +115,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
