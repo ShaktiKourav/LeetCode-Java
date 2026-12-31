@@ -179,6 +179,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0268-missing-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -232,6 +233,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
@@ -700,6 +702,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0303-range-sum-query-immutable) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Search Tree
 |  |
