@@ -67,6 +67,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0389-find-the-difference](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0523-continuous-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0904-fruit-into-baskets) |
@@ -185,6 +186,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0350-intersection-of-two-arrays-ii](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0506-relative-ranks) |
+| [0523-continuous-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0561-array-partition) |
@@ -235,6 +237,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0209-minimum-size-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0930-binary-subarrays-with-sum) |
@@ -338,6 +341,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 | [0504-base-7](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0509-fibonacci-number) |
+| [0523-continuous-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0728-self-dividing-numbers) |
 | [0812-largest-triangle-area](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0812-largest-triangle-area) |
@@ -753,6 +757,7 @@ Solutions are uploaded automatically using **LeetHub V2** after successful submi
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0287-find-the-duplicate-number) |
+| [0523-continuous-subarray-sum](https://github.com/ShaktiKourav/LeetCode-Java/tree/master/0523-continuous-subarray-sum) |
 ## Polygons
 |  |
 | ------- |
